@@ -18,6 +18,12 @@ Follow the steps to make one:-
 
 5. Again press "create" for further steps.
 
+![](https://github.com/vito1211/playstation-/blob/main/create%202.png)
+
+6. Now enter your date of birth to proceed.
+
+
+
 
 
 
