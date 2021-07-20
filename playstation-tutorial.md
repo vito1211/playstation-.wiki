@@ -1,4 +1,4 @@
-# How to make a playstation network ID
+# How to Make a Playstation Network ID
 
 Follow the steps to make one:-
 
