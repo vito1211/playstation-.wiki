@@ -26,6 +26,11 @@ Follow the steps to make one:-
 
 7. Now the user needs to enter the location. 
 
+![](https://github.com/vito1211/playstation-/blob/main/region%20selection.png)
+
+8. Now the user is supposed to enter the email-id and password to proceed. 
+
+
 
 
 
