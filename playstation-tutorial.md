@@ -38,6 +38,12 @@ Follow the steps to make one:-
 
 10. Now an online ID has to be generated so that the user can surf online.
 
+![](https://github.com/vito1211/playstation-/blob/main/profile%20part%201.png)
+
+11. Also, put your first and last name for emails
+
+
+
 
 
 
