@@ -22,6 +22,12 @@ Follow the steps to make one:-
 
 6. Now enter your date of birth to proceed.
 
+![](https://github.com/vito1211/playstation-/blob/main/date%20of%20birth.png)
+
+7. Now the user needs to enter the location. 
+
+
+
 
 
 
