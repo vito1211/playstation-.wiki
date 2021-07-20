@@ -20,19 +20,19 @@ Follow the steps to make one:-
 
 ![](https://github.com/vito1211/playstation-/blob/main/create%202.png)
 
-6. Now enter your date of birth to proceed.
+6. Now enter date of birth to proceed.
 
 ![](https://github.com/vito1211/playstation-/blob/main/date%20of%20birth.png)
 
-7. Now the user needs to enter the location. 
+7. Enter the current location. 
 
 ![](https://github.com/vito1211/playstation-/blob/main/region%20selection.png)
 
-8. Now the user is supposed to enter the email-id and password to proceed. 
+8. Fill in the email address and password to proceed. 
 
 ![](https://github.com/vito1211/playstation-/blob/main/emaild%20id%20nd%20password.png)
 
-9. Now enter your residential address. 
+9. Now enter the residential address. 
 
 ![](https://github.com/vito1211/playstation-/blob/main/adress.png)
 
@@ -40,7 +40,7 @@ Follow the steps to make one:-
 
 ![](https://github.com/vito1211/playstation-/blob/main/profile%20part%201.png)
 
-11. Also, put your first and last name for emails.
+11. Also, put first and last name for emails.
 
 ![](https://github.com/vito1211/playstation-/blob/main/profile%20part%202.png)
 
