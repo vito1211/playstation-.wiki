@@ -32,6 +32,14 @@ Follow the steps to make one:-
 
 ![](https://github.com/vito1211/playstation-/blob/main/emaild%20id%20nd%20password.png)
 
+9. Now enter your residential address. 
+
+![](https://github.com/vito1211/playstation-/blob/main/adress.png)
+
+10. Now an online ID has to be generated so that the user can surf online.
+
+
+
 
 
 
