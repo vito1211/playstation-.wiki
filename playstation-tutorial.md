@@ -40,7 +40,13 @@ Follow the steps to make one:-
 
 ![](https://github.com/vito1211/playstation-/blob/main/profile%20part%201.png)
 
-11. Also, put your first and last name for emails
+11. Also, put your first and last name for emails.
+
+![](https://github.com/vito1211/playstation-/blob/main/profile%20part%202.png)
+
+12. Now press on the empty box and click "Agree and and Create Account".
+
+
 
 
 
