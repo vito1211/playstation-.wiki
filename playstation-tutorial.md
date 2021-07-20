@@ -48,7 +48,9 @@ Follow the steps to make one:-
 
 ![](https://github.com/vito1211/playstation-/blob/main/agree%20and%20continue.png)
 
-13. Account has been made successfully
+13. Account has been made successfully.
+
+![](https://github.com/vito1211/playstation-/blob/main/account%20made.png)
 
 
 
