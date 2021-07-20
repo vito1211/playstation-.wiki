@@ -14,6 +14,10 @@ Follow the steps to make one:-
 
 4. After entering the page, click "create new account".
 
+![](https://github.com/vito1211/playstation-/blob/main/create%20new%20account.png)
+
+5. Again press "create" for further steps.
+
 
 
 
