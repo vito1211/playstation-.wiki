@@ -46,6 +46,12 @@ Follow the steps to make one:-
 
 12. Now press on the empty box and click "Agree and and Create Account".
 
+![](https://github.com/vito1211/playstation-/blob/main/agree%20and%20continue.png)
+
+13. Account has been made successfully
+
+
+
 
 
 
