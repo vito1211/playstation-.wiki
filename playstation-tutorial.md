@@ -30,6 +30,8 @@ Follow the steps to make one:-
 
 8. Now the user is supposed to enter the email-id and password to proceed. 
 
+![](https://github.com/vito1211/playstation-/blob/main/emaild%20id%20nd%20password.png)
+
 
 
 
