@@ -44,7 +44,7 @@ Follow the steps to make one:-
 
 ![](https://github.com/vito1211/playstation-/blob/main/profile%20part%202.png)
 
-12. Now press on the empty box and click "Agree and and Create Account".
+12. Click on the check box and click "Agree and Create Account".
 
 ![](https://github.com/vito1211/playstation-/blob/main/agree%20and%20continue.png)
 
